@@ -6,25 +6,12 @@ export default function Home({ title}) {
       <img
         className="img-feat"
         src={featImg}
-        alt="Red30 Tech conference attendees on a laptop"
+        alt="RP"
       />
 
       <h1>{title}</h1>
       <p>
-        This is a fictitious company and conference created by{" "}
-        <a
-          href="https://www.linkedin.com/feed/"
-          target="_blank"
-          rel="noreferrer noopener"
-        >
-          LinkedIn Corporation, or its affiliates
-        </a>
-        , solely for the creation and development of educational training
-        materials. Any resemblance to real products or services is purely
-        coincidental. Information provided about the products or services is
-        also fictitious and should not be construed as representative of actual
-        products or services on the market in a similar product or service
-        category.
+        If you’re eager to explore cutting-edge technologies and love tackling challenges, come join us at RP School of Infocomm (SOI). Here, we’ll help you uncover your technical potential and fuel your passion for innovative digital solutions. With six dynamic diploma programmes spanning diverse infocomm fields, we provide the perfect platform to kickstart your journey in the tech world.
       </p>
     </div>
   );

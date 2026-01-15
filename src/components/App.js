@@ -23,7 +23,7 @@ function App() {
         <Route path="confirmed" element={<Confirmation />} />
         <Route path="*" element={<h1 className="not-found">Page not found</h1>} />
       </Routes>
-      <footer className="container"> &copy;2022 | Course Enrolment Portal</footer>
+      <footer className="container"> &copy;2025 | <a href="https://www.rp.edu.sg/schools-courses">Republic Polytechnic</a></footer>
     </div>
   );
 }

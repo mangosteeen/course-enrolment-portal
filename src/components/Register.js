@@ -5,10 +5,11 @@ export default function Register() {
   const navigate = useNavigate();
   const nameRef = useRef(null);
   const emailRef = useRef(null);
+  const courseRef = useRef(null);
 
   function handleSubmit(event) {
     event.preventDefault();
-    navigate("/confirmed", { state: { name: nameRef.current.value, email: emailRef.current.value } });
+    navigate("/confirmed", { state: { name: nameRef.current.value, course: courseRef.current.value , email: emailRef.current.value } });
   }
 
   return (
@@ -18,6 +19,10 @@ export default function Register() {
         <label>
           Name:
           <input type="text" ref={nameRef} />
+        </label>
+        <label>
+          Course:
+          <input type="course" ref={courseRef} />
         </label>
         <label>
           Email:
