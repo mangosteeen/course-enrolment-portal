@@ -1,22 +1,19 @@
 import { useParams, NavLink } from "react-router-dom";
+import { getCategory } from "../api"; 
 
 export default function Category() {
-  const { diplomaId } = useParams();
-  
-  // Example modules for a diploma
-  const modules = [
-    { id: "module1", name: "Introduction to Programming" },
-    { id: "module2", name: "Web Development" }
-  ];
+  const { diplomaId } = useParams(); 
+  const diploma = getCategory(diplomaId);
 
   return (
     <div className="container">
-      <h2>{diplomaId} Modules</h2>
+      <h2>{diploma.name} Modules</h2>
       <ul>
-        {modules.map(module => (
+        {diploma.modules.map(module => (
           <li key={module.id}>
+            {/* Ensure that the path is correct */}
             <NavLink to={`/categories/${diplomaId}/${module.id}`}>
-              {module.name}
+              {module.code} | {module.name}
             </NavLink>
           </li>
         ))}
